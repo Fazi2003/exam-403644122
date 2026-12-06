@@ -1,0 +1,497 @@
+
+S7-8@SITE7-8 UCRT64 ~/Desktop (master)
+$ git clone https://github.com/akramebadi1400-cell/exam-shop.git 
+Cloning into 'exam-shop'...
+remote: Enumerating objects: 16, done.
+remote: Counting objects: 100% (16/16), done.
+remote: Compressing objects: 100% (11/11), done.
+remote: Total 16 (delta 4), reused 16 (delta 4), pack-reused 0 (from 0)
+Receiving objects: 100% (16/16), done.
+Resolving deltas: 100% (4/4), done.
+
+S7-8@SITE7-8 UCRT64 ~/Desktop (master)
+$ cd exam-shop/
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (main)
+$ git config user.name faezeh
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (main)
+$ git config user.email faezehkeramati82@gmail.com
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (main)
+$ git remote set-url origin https://github.com/Fazi2003/exam-403644122.git
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (main)
+$ git branch -vv
+* main 0975d8e [origin/main] Add gitignore
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (main)
+$ git branch -v
+* main 0975d8e Add gitignore
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (main)
+$ git push -u origin --all
+Enumerating objects: 8, done.
+Counting objects: 100% (8/8), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (6/6), done.
+Writing objects: 100% (8/8), 882 bytes | 882.00 KiB/s, done.
+Total 8 (delta 1), reused 6 (delta 1), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), done.
+To https://github.com/Fazi2003/exam-403644122.git
+ * [new branch]      main -> main
+branch 'main' set up to track 'origin/main'.
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (main)
+$ git branch 
+* main
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (main)
+$ git switch -c  feature/loyalty
+Switched to a new branch 'feature/loyalty'
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (feature/loyalty)
+$ cd ..
+
+S7-8@SITE7-8 UCRT64 ~/Desktop (master)
+$ cd exam-shop/
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (feature/loyalty)
+$ git switch main 
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (main)
+$ git switch -c  feature/seasonal
+Switched to a new branch 'feature/seasonal'
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (feature/seasonal)
+$ git switch main
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (main)
+$ git branch
+  feature/loyalty
+  feature/seasonal
+* main
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (main)
+$ git add README.md 
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (main)
+$ git restore --staged 
+fatal: you must specify path(s) to restore
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (main)
+$ git restore 
+fatal: you must specify path(s) to restore
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (main)
+$ git add README.md 
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (main)
+$ git status -s
+M  README.md
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (main)
+$ git commit -m "s403644122-examinee-info-update "
+[main 78ced18] s403644122-examinee-info-update
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (main)
+$ git log --graph --oneline --all
+* 78ced18 (HEAD -> main) s403644122-examinee-info-update
+* 0975d8e (origin/main, origin/HEAD, feature/seasonal, feature/loyalty) Add gitignore
+| * a133299 (origin/feature/seasonal) Update DISCOUNT_RATE and add seasonal.py
+|/
+| * 4b22fdc (origin/feature/loyalty) Update DISCOUNT_RATE and add loyalty.py
+|/
+* 82f21ae Initial project files
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (main)
+$ git switch -c issue-tester
+Switched to a new branch 'issue-tester'
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (issue-tester)
+$ mkdir invoice.py
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (issue-tester)
+$ cd invoice.py
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop/invoice.py (issue-tester)
+$ cd .
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop/invoice.py (issue-tester)
+$ cd ..
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (issue-tester)
+$ echo "def make_invoice(name, total):"
+def make_invoice(name, total):
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (issue-tester)
+$ git add invoice.py 
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (issue-tester)
+$ git commit "invoice-test-for-issu"
+error: pathspec 'invoice-test-for-issu' did not match any file(s) known to git
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (issue-tester)
+$ git push -u origin issue-tester 
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 371 bytes | 371.00 KiB/s, done.
+Total 3 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+remote:
+remote: Create a pull request for 'issue-tester' on GitHub by visiting:
+remote:      https://github.com/Fazi2003/exam-403644122/pull/new/issue-tester
+remote:
+To https://github.com/Fazi2003/exam-403644122.git
+ * [new branch]      issue-tester -> issue-tester
+branch 'issue-tester' set up to track 'origin/issue-tester'.
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (issue-tester)
+$
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (issue-tester)
+$ git add invoice.py
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (issue-tester)
+$ git commit "invoice-test-for-issu"
+error: pathspec 'invoice-test-for-issu' did not match any file(s) known to git
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (issue-tester)
+$ git commit -m "invoice-test-for-issu"
+[issue-tester b567585] invoice-test-for-issu
+ 1 file changed, 3 insertions(+)
+ create mode 100644 invoice.py
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (issue-tester)
+$ git pull
+remote: Enumerating objects: 1, done.
+remote: Counting objects: 100% (1/1), done.
+remote: Total 1 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+Unpacking objects: 100% (1/1), 914 bytes | 304.00 KiB/s, done.
+From https://github.com/Fazi2003/exam-403644122
+   0975d8e..190c2cc  main       -> origin/main
+Already up to date.
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (issue-tester)
+$ git switch main 
+Switched to branch 'main'
+Your branch is behind 'origin/main' by 1 commit, and can be fast-forwarded.
+  (use "git pull" to update your local branch)
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (main)
+$ git pull
+Updating 78ced18..190c2cc
+Fast-forward
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (main)
+$ git switch -c for-cuestion3
+Switched to a new branch 'for-cuestion3'
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (for-cuestion3)
+$ git add cart.py 
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (for-cuestion3)
+$ git commit -m "update-of-cart"
+[for-cuestion3 4e1ead8] update-of-cart
+ 1 file changed, 3 insertions(+), 1 deletion(-)
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (for-cuestion3)
+$ git switch main
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (main)
+$ git merge for-cuestion3 
+Updating 190c2cc..4e1ead8
+Fast-forward
+ cart.py | 4 +++-
+ 1 file changed, 3 insertions(+), 1 deletion(-)
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (main)
+$ git log --graph --oneline --all
+* 4e1ead8 (HEAD -> main, for-cuestion3) update-of-cart
+* 4e1ead8 (HEAD -> main, for-cuestion3) update-of-cart
+*   190c2cc (origin/main, origin/HEAD) Merge pull request #1 from Fazi2003/issue-tester
+|\
+| | * b567585 (issue-tester) invoice-test-for-issu
+| |/
+| * 78ced18 (origin/issue-tester) s403644122-examinee-info-update
+|/
+* 0975d8e (feature/seasonal, feature/loyalty) Add gitignore
+| * a133299 (origin/feature/seasonal) Update DISCOUNT_RATE and add seasonal.py
+|/
+| * 4b22fdc (origin/feature/loyalty) Update DISCOUNT_RATE and add loyalty.py
+|/
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (main)
+$ git merge feature/loyalty
+Already up to date.
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (main)
+$ git merge feature/seasonal
+Already up to date.
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (main)
+$ git switch eature/loyalty
+fatal: invalid reference: eature/loyalty
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (main)
+$ git switch feature/loyalty
+Switched to branch 'feature/loyalty'
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (feature/loyalty)
+$ git add config.py 
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (feature/loyalty)
+$ git commit -m "sakht_conflict"
+[feature/loyalty d633b7c] sakht_conflict
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (feature/loyalty)
+$ git switch feature/seasonal
+Switched to branch 'feature/seasonal'
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (feature/seasonal)
+$ git add config.py
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (feature/seasonal)
+$ git commit -m "sakht_conflict2"
+[feature/seasonal c551131] sakht_conflict2
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (feature/seasonal)
+$ git switch main 
+Switched to branch 'main'
+Your branch is ahead of 'origin/main' by 1 commit.
+  (use "git push" to publish your local commits)
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (main)
+$ git pu
+pull   push   
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (main)
+$ git push 
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 366 bytes | 366.00 KiB/s, done.
+Total 3 (delta 2), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (2/2), completed with 2 local objects.
+To https://github.com/Fazi2003/exam-403644122.git
+   190c2cc..4e1ead8  main -> main
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (main)
+$ gui
+bash: gui: command not found
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (main)
+$
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (main)
+$ git switch f
+feature/loyalty    feature/seasonal   for-cuestion3      
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (main)
+$ git switch feature/loyalty
+Switched to branch 'feature/loyalty'
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (feature/loyalty)
+$
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (feature/loyalty)
+$ git push
+fatal: The current branch feature/loyalty has no upstream branch.
+To push the current branch and set the remote as upstream, use
+
+    git push --set-upstream origin feature/loyalty
+
+To have this happen automatically for branches without a tracking
+upstream, see 'push.autoSetupRemote' in 'git help config'.
+
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (feature/loyalty)
+$ git push --set-upstream origin feature/loyalty
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 334 bytes | 334.00 KiB/s, done.
+Total 3 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+remote:
+remote: Create a pull request for 'feature/loyalty' on GitHub by visiting:
+remote:      https://github.com/Fazi2003/exam-403644122/pull/new/feature/loyalty
+remote:
+To https://github.com/Fazi2003/exam-403644122.git
+ * [new branch]      feature/loyalty -> feature/loyalty
+branch 'feature/loyalty' set up to track 'origin/feature/loyalty'.
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (feature/loyalty)
+$ git switch feature/seasonal
+Switched to branch 'feature/seasonal'
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (feature/seasonal)
+$ git push --set-upstream origin feature/seasonal
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 334 bytes | 334.00 KiB/s, done.
+Total 3 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+remote:
+remote: Create a pull request for 'feature/seasonal' on GitHub by visiting:
+remote:      https://github.com/Fazi2003/exam-403644122/pull/new/feature/seasonal
+remote:
+To https://github.com/Fazi2003/exam-403644122.git
+ * [new branch]      feature/seasonal -> feature/seasonal
+branch 'feature/seasonal' set up to track 'origin/feature/seasonal'.
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (feature/seasonal)
+$ git switch main 
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (main)
+$ git switch feature/seasonal
+Switched to branch 'feature/seasonal'
+Your branch is up to date with 'origin/feature/seasonal'.
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (feature/seasonal)
+$ git switch feature/loyalty
+Switched to branch 'feature/loyalty'
+Your branch is up to date with 'origin/feature/loyalty'.
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (feature/loyalty)
+$ git add config.py
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (feature/loyalty)
+$ git commit -m "sakht_conflict3"
+On branch feature/loyalty
+Your branch is up to date with 'origin/feature/loyalty'.
+
+nothing to commit, working tree clean
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (feature/loyalty)
+$ git posh
+git: 'posh' is not a git command. See 'git --help'.
+
+The most similar command is
+        push
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (feature/loyalty)
+$ git push
+Everything up-to-date
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (feature/loyalty)
+$ git push -u origin --all
+Enumerating objects: 4, done.
+Counting objects: 100% (4/4), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 353 bytes | 353.00 KiB/s, done.
+Total 3 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+To https://github.com/Fazi2003/exam-403644122.git
+   78ced18..b567585  issue-tester -> issue-tester
+ * [new branch]      for-cuestion3 -> for-cuestion3
+branch 'feature/loyalty' set up to track 'origin/feature/loyalty'.
+branch 'feature/seasonal' set up to track 'origin/feature/seasonal'.
+branch 'issue-tester' set up to track 'origin/issue-tester'.
+branch 'main' set up to track 'origin/main'.
+branch 'for-cuestion3' set up to track 'origin/for-cuestion3'.
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (feature/loyalty)
+$ git switch feature/seasonal
+Switched to branch 'feature/seasonal'
+Your branch is up to date with 'origin/feature/seasonal'.
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (feature/seasonal)
+$ git switch main
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (main)
+$ git add config.py 
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (main)
+$ git commit -m "sakht-conf"
+[main 07f2cd8] sakht-conf
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (main)
+$ git switch feature/loyalty 
+Switched to branch 'feature/loyalty'
+Your branch is up to date with 'origin/feature/loyalty'.
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (feature/loyalty)
+$ git add config.py
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (feature/loyalty)
+$ git commit -m "sakht-conff"
+[feature/loyalty 49290ab] sakht-conff
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (feature/loyalty)
+$ git push 
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 279 bytes | 279.00 KiB/s, done.
+Total 3 (delta 2), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (2/2), completed with 2 local objects.
+To https://github.com/Fazi2003/exam-403644122.git
+   d633b7c..49290ab  feature/loyalty -> feature/loyalty
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (feature/loyalty)
+$ main merg
+bash: main: command not found
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (feature/loyalty)
+$ git switch main 
+Switched to branch 'main'
+Your branch is ahead of 'origin/main' by 1 commit.
+  (use "git push" to publish your local commits)
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (main)
+$ git merge feature/loyalty 
+Auto-merging config.py
+CONFLICT (content): Merge conflict in config.py
+Automatic merge failed; fix conflicts and then commit the result.
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (main|MERGING)
+$ git merge feature/loyalty 
+error: Merging is not possible because you have unmerged files.
+hint: Fix them up in the work tree, and then use 'git add/rm <file>'
+hint: as appropriate to mark resolution and make a commit.
+fatal: Exiting because of an unresolved conflict.
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (main|MERGING)
+$ git push 
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 331 bytes | 331.00 KiB/s, done.
+Total 3 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+To https://github.com/Fazi2003/exam-403644122.git
+   4e1ead8..07f2cd8  main -> main
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (main|MERGING)
+$
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (main|MERGING)
+$
+
+S7-8@SITE7-8 UCRT64 ~/Desktop/exam-shop (main|MERGING)
+$
